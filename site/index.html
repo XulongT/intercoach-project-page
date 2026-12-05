@@ -6,7 +6,7 @@
   <meta name="color-scheme" content="light dark">
   <meta name="description" content="InterCoach, a learner-responsive XR system for interactive motor-skill training.">
   <title>InterCoach | Interactive Motor-Skill Training in XR</title>
-  <link rel="stylesheet" href="styles.css?v=theme-switch">
+  <link rel="stylesheet" href="styles.css?v=combined-pipeline-caption">
   <link id="dark-colors" rel="stylesheet" href="dark-colors.css" media="(prefers-color-scheme: dark)">
   <script src="theme.js?v=switch"></script>
   <script src="citation.js" defer></script>
@@ -62,11 +62,11 @@
   <section class="section" id="method">
     <div class="section-heading">
       <p class="section-kicker">Method</p>
-      <h2>InterCoach Framework</h2>
+      <h2>InterCoach Overview</h2>
     </div>
     <figure class="figure-panel method-figure">
       <a href="assets/overview.webp" target="_blank" rel="noopener"><img src="assets/overview.webp" width="2200" height="515" alt="Construct–Practice–Correct system overview. Open full-size image." loading="lazy"></a>
-      <figcaption>Construct–Practice–Correct Workflow</figcaption>
+      <figcaption class="figure-caption">Overview of the InterCoach system and its <strong>Construct–Practice–Correct workflow</strong>.</figcaption>
     </figure>
   </section>
   <section class="section pipeline-section" id="pipeline">
@@ -77,10 +77,13 @@
     <figure class="figure-panel pipeline-images" aria-label="InterCoach Agent pipelines">
       <a href="assets/construction-pipeline.webp" target="_blank" rel="noopener"><img src="assets/construction-pipeline.webp" width="2400" height="968" alt="Construction Agent pipeline." loading="lazy"></a>
       <a class="connected-pipelines" href="assets/practice-correction-pipeline.pdf" target="_blank" rel="noopener"><img src="assets/practice-correction-pipeline.webp" width="2200" height="478" alt="Connected Practice and Correction pipelines, with a feedback loop for focused re-practice and reassessment." loading="lazy"></a>
-      <figcaption class="pipeline-labels">
-        <span>Construction Agent</span>
-        <span>Practice Agent</span>
-        <span>Correction Agent</span>
+      <figcaption class="pipeline-caption">
+        <div class="pipeline-labels">
+          <span>Construction Agent</span>
+          <span>Practice Agent</span>
+          <span>Correction Agent</span>
+        </div>
+        <p class="figure-caption"><strong>Construction Agent pipeline</strong> from Learner Intent <i>I</i> and Environment Context <i>E</i> to the learner-selected Task Specification <i>T</i>. <strong>Practice and Correction pipelines</strong>, including the return of Correction Plan Π<sub>C</sub><sup>(j)</sup> back for Focused Re-Practice and reassessment.</p>
       </figcaption>
     </figure>
   </section>

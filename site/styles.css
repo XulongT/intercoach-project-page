@@ -470,6 +470,22 @@ h2 {
   margin-top: 12px;
 }
 
+.figure-panel .figure-caption {
+  margin: 12px 0 0;
+  padding: 12px clamp(12px, 2vw, 20px);
+  border-radius: 10px;
+  background: var(--panel-strong);
+  color: var(--muted);
+  font-size: 0.95rem;
+  font-weight: 400;
+  line-height: 1.55;
+  text-align: left;
+}
+
+.figure-caption strong {
+  color: var(--ink);
+}
+
 .method-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -934,10 +950,14 @@ footer a {
   padding-top: 0;
 }
 
-.pipeline-images {
+.pipeline-images,
+.pipeline-labels {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: clamp(4px, 1vw, 12px);
+}
+
+.pipeline-images {
   align-items: center;
 }
 
@@ -945,9 +965,6 @@ footer a {
   grid-column: span 2;
 }
 
-.pipeline-labels {
+.pipeline-caption {
   grid-column: 1 / -1;
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  column-gap: inherit;
 }
