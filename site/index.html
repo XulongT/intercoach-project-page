@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="InterCoach, a learner-responsive XR system for interactive motor-skill training.">
+  <title>InterCoach | Interactive Motor-Skill Training in XR</title>
+  <link rel="stylesheet" href="styles.css?v=theme-switch">
+  <link id="dark-colors" rel="stylesheet" href="dark-colors.css" media="(prefers-color-scheme: dark)">
+  <script src="theme.js?v=switch"></script>
+  <script src="citation.js" defer></script>
+  <script src="video-dialog.js?v=full-screen" defer></script>
+</head>
+<body>
+<main>
+  <a class="skip-link" href="#abstract">Skip to abstract</a>
+  <header class="paper-hero" id="top">
+    <nav class="topbar" aria-label="Primary navigation">
+      <a class="brand" href="#top" aria-label="InterCoach home">InterCoach</a>
+      <div class="navlinks">
+        <a href="#abstract">Abstract</a><a href="#method">Method</a>
+        <a href="#workflow">Workflow</a>
+        <a href="#citation">BibTeX</a>
+      </div>
+      <button id="theme-switch" class="theme-switch" type="button" role="switch" aria-label="Dark mode" aria-checked="false" title="Dark mode" hidden>
+        <span class="theme-thumb" aria-hidden="true">
+          <span class="theme-sun">☀︎</span><span class="theme-moon">☾</span>
+        </span>
+      </button>
+    </nav>
+    <section class="hero-title" aria-labelledby="page-title">
+      <figure class="hero-teaser"><img src="assets/teaser.webp" width="2200" height="588" alt="InterCoach in reference-guided, cooperative, and adversarial XR training configurations." fetchpriority="high"></figure>
+      <p class="venue">IEEE VR 2027</p>
+      <h1 id="page-title">InterCoach</h1>
+      <p class="subtitle"><span>A Learner-Responsive XR System for Interactive Motor-Skill Training</span>
+        <span>through Construction, Practice, and Correction Agents</span></p>
+      <div class="authors" aria-label="Authors">
+        <span>Xulong Tang<sup>1,*</sup></span>
+        <span>Kaixing Yang<sup>3,*,†</sup></span>
+        <span>Difan Jia<sup>1</sup></span>
+        <span>Balakrishnan Prabhakaran<sup>2</sup></span>
+        <span>Rawan Alghofaili<sup>1</sup></span>
+      </div>
+      <ul class="affiliations" aria-label="Institutions">
+        <li><sup>1</sup><img src="assets/affiliations/utd-slide.png" width="419" height="75" alt="The University of Texas at Dallas"></li>
+        <li><sup>2</sup><img src="assets/affiliations/ualbany-slide.png" width="1105" height="195" alt="University at Albany"></li>
+        <li><sup>3</sup><img src="assets/affiliations/tencent-slide.png" width="1250" height="236" alt="Tencent"></li>
+      </ul>
+      <p class="author-notes"><span>* Co-first authors</span><span>† Project Leader</span></p>
+      <div class="actions" aria-label="Project resources">
+        <button class="button" type="button" disabled>Paper</button>
+        <a class="button primary" href="#workflow">Video</a>
+        <button class="button" type="button" disabled>Code</button>
+      </div>
+    </section>
+  </header>
+  <section class="section abstract-section" id="abstract">
+    <div class="section-heading"><h2>Abstract</h2></div>
+    <div class="abstract-card"><p>Motor skills support exercise, rehabilitation, and everyday activities, and learners develop these skills through demonstration, practice, and feedback. Extended reality (XR) can integrate these learning functions in embodied and repeatable environments, but existing systems often separate them from one another or rely on predefined instructional content. Meanwhile, controllable 3D human motion generation can expand customizable training content, but generated motions themselves do not contain the instructional context needed to tell learners how to practice, how their performance should be assessed, or what they should practice next. Combining these two capabilities requires training content, role relationships, practice guidance, performance assessment, and correction to remain aligned with the same learner goal, yet existing research has not provided such an end-to-end training workflow. To address this gap, we propose Construct–Practice–Correct (CPC), a theory-grounded paradigm for motor-skill training. CPC connects intent-driven task construction, embodied and role-aware practice, evidence-driven correction, and focused re-practice and reassessment of the same task into a continuous cycle. Based on CPC, we introduce InterCoach, a human-centered multi-agent XR system that enables learners to turn their training goals and practice contexts into executable tasks, engage in embodied practice with virtual training counterparts serving specific training roles, and use performance evidence to decide what to focus on in subsequent practice. InterCoach comprises three backstage Agents that work together. The Construction Agent transforms learner intent and practice context into executable training tasks. The Practice Agent generates role-aware guidance for the selected task and organizes observation and embodied practice. The Correction Agent diagnoses learner performance and thereby guides focused re-practice and reassessment. InterCoach implements this workflow across Reference-Guided, Cooperative, and Adversarial configurations.</p></div>
+  </section>
+  <section class="section" id="method">
+    <div class="section-heading">
+      <p class="section-kicker">Method</p>
+      <h2>InterCoach Framework</h2>
+    </div>
+    <figure class="figure-panel method-figure">
+      <a href="assets/overview.webp" target="_blank" rel="noopener"><img src="assets/overview.webp" width="2200" height="515" alt="Construct–Practice–Correct system overview. Open full-size image." loading="lazy"></a>
+      <figcaption>Construct–Practice–Correct Workflow</figcaption>
+    </figure>
+  </section>
+  <section class="section pipeline-section" id="pipeline">
+    <div class="section-heading">
+      <p class="section-kicker">Method</p>
+      <h2>InterCoach Pipeline</h2>
+    </div>
+    <figure class="figure-panel pipeline-images" aria-label="InterCoach Agent pipelines">
+      <a href="assets/construction-pipeline.webp" target="_blank" rel="noopener"><img src="assets/construction-pipeline.webp" width="2400" height="968" alt="Construction Agent pipeline." loading="lazy"></a>
+      <a class="connected-pipelines" href="assets/practice-correction-pipeline.pdf" target="_blank" rel="noopener"><img src="assets/practice-correction-pipeline.webp" width="2200" height="478" alt="Connected Practice and Correction pipelines, with a feedback loop for focused re-practice and reassessment." loading="lazy"></a>
+      <figcaption class="pipeline-labels">
+        <span>Construction Agent</span>
+        <span>Practice Agent</span>
+        <span>Correction Agent</span>
+      </figcaption>
+    </figure>
+  </section>
+  <section class="section workflow-section" id="workflow">
+    <div class="section-heading">
+      <p class="section-kicker">User Workflow · Cooperative</p>
+      <h2>Partner Dance</h2>
+    </div>
+    <div class="workflow-grid agent-video-grid" id="video">
+      <figure class="workflow-card">
+        <a class="video-preview" href="assets/cooperative-demo.mp4?v=dialog#t=1,51" data-video-title="Construction Agent" aria-label="Play Construction Agent" aria-haspopup="dialog">
+          <img src="assets/construction-title.jpg" width="960" height="540" alt="" loading="lazy">
+          <span class="video-play-icon" aria-hidden="true"></span>
+        </a>
+        <figcaption><strong>Construction Agent</strong></figcaption>
+      </figure>
+      <figure class="workflow-card">
+        <a class="video-preview" href="assets/cooperative-demo.mp4?v=dialog#t=51,108" data-video-title="Practice Agent" aria-label="Play Practice Agent" aria-haspopup="dialog">
+          <img src="assets/practice-title.jpg" width="960" height="540" alt="" loading="lazy">
+          <span class="video-play-icon" aria-hidden="true"></span>
+        </a>
+        <figcaption><strong>Practice Agent</strong></figcaption>
+      </figure>
+      <figure class="workflow-card">
+        <a class="video-preview" href="assets/cooperative-demo.mp4?v=dialog#t=108,266" data-video-title="Correction Agent" aria-label="Play Correction Agent" aria-haspopup="dialog">
+          <img src="assets/correction-title.jpg" width="960" height="540" alt="" loading="lazy">
+          <span class="video-play-icon" aria-hidden="true"></span>
+        </a>
+        <figcaption><strong>Correction Agent</strong></figcaption>
+      </figure>
+    </div>
+  </section>
+  <div class="section workflow-grid" id="training-configurations">
+    <section id="yoga">
+      <div class="section-heading">
+        <p class="section-kicker">User Workflow · Reference Guided</p>
+        <h2>Yoga</h2>
+      </div>
+      <figure class="workflow-card">
+        <a class="video-preview" href="assets/reference-guided-demo.mp4" data-video-title="Yoga" aria-label="Play Yoga" aria-haspopup="dialog">
+          <img src="assets/reference-guided-demo.jpg" width="960" height="540" alt="" loading="lazy">
+          <span class="video-play-icon" aria-hidden="true"></span>
+        </a>
+      </figure>
+    </section>
+    <section id="boxing">
+      <div class="section-heading">
+        <p class="section-kicker">User Workflow · Adversarial</p>
+        <h2>Boxing</h2>
+      </div>
+      <figure class="workflow-card">
+        <a class="video-preview" href="assets/adversarial-demo.mp4" data-video-title="Boxing" aria-label="Play Boxing" aria-haspopup="dialog">
+          <img src="assets/adversarial-demo.jpg" width="960" height="540" alt="" loading="lazy">
+          <span class="video-play-icon" aria-hidden="true"></span>
+        </a>
+      </figure>
+    </section>
+  </div>
+  <section class="section citation-section" id="citation">
+    <div class="citation-block">
+      <div class="citation-heading">
+        <p class="section-kicker">Citation</p>
+        <h2>BibTeX</h2>
+        <button type="button" class="copy-button" id="copy-bibtex" aria-live="polite">Copy BibTeX</button>
+      </div>
+      <pre><code id="bibtex">@inproceedings{tang2027intercoach,
+  title={InterCoach: A Learner-Responsive XR System for Interactive Motor-Skill Training through Construction, Practice, and Correction Agents},
+  author={Tang, Xulong and Yang, Kaixing and Jia, Difan and Prabhakaran, Balakrishnan and Alghofaili, Rawan},
+  booktitle={2027 IEEE Conference on Virtual Reality and 3D User Interfaces (VR)},
+  year={2027},
+  organization={IEEE}
+}</code></pre>
+    </div>
+  </section>
+  <footer><span>© Xulong Tang 2026</span><a href="#top">Back to top</a></footer>
+</main>
+<dialog class="video-dialog" id="video-dialog" aria-labelledby="video-dialog-title">
+  <header class="video-dialog-header">
+    <h2 id="video-dialog-title">Demo</h2>
+    <form class="video-dialog-actions" method="dialog">
+      <button type="button" id="video-fullscreen">Full screen</button>
+      <button type="submit" autofocus>Close</button>
+    </form>
+  </header>
+  <video controls playsinline preload="metadata" aria-labelledby="video-dialog-title"></video>
+  <p class="video-dialog-error" role="status" hidden>The video could not load. <a>Open the video directly.</a></p>
+</dialog>
+</body>
+</html>
